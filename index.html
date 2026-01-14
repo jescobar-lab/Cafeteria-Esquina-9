@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetería Esquina 9</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <!--Menu-->
+        <div class="contenedor">
+            <h1 class="logo">Cafetería Esquina 9</h1>
+
+            <nav class="nav">
+                <ul class="menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <button class="btn-menu" aria-label="Abrir menú">☰</button>
+        </div>
+    </header>
+
+    <main class="main">
+        <section id="inicio" class="hero">
+            <!--Hero-->
+            <div class="hero-contenido">
+                <h1>Café de especialidad, pastelería casera y un espacio para disfrutar sin apuros.</h1>
+                <p>
+                    “Café artesanal en el corazon del barrio.”
+                </p>
+
+                <a href="https://wa.me/5521959242011?text=Hola%20quiero%20informacion" 
+                class="btn-contacto" 
+                target="_blank"
+                aria-label="Contactar por WhatsApp, se abre en una nueva pestaña">
+                
+                    Contáctanos
+                </a>
+            </div>
+        </section>
+
+        <section id="contenido">
+            <!--Acerca de -->
+            <div class="contenido-largo">
+                <h2>Acerca de Nosotros:</h2>
+                <p>Café Esquina 9 nació como un pequeño proyecto familiar con una idea clara: crear un lugar donde el buen café y la calma del barrio se encuentren.</p>
+                <p>Trabajamos con granos seleccionados y recetas caseras, cuidando cada detalle para que cada visita sea una experiencia simple, cercana y auténtica.</p>
+                <p>Creemos en el trato personalizado, en el café recién hecho y en los espacios que invitan a quedarse un rato más. </p>
+            </div>
+        </section>
+
+        <section id="seccion-carta">
+            <!--Carta -->
+            <div class="carta">
+                <h2 class="carta-titulo">Carta</h2>
+
+                <div class="carta-contenido">
+                    <div class="carta-seccion">
+                        <h3>Bebidas Calientes</h3>
+                        <ul>
+                            <li>Espresso — $2.50</li>
+                            <li>Americano — $2.80</li>
+                            <li>Cappuccino — $3.50</li>
+                            <li>Latte — $3.80</li>
+                            <li>Mocha — $4.00</li>
+                        </ul>
+                    </div>
+
+                    <div class="carta-seccion"> 
+                        <h3>Bebidas Frías</h3>
+                        <ul>
+                            <li>Iced Latte — $4.20</li>
+                            <li>Cold Brew — $4.50</li>
+                            <li>Té Helado — $3.00</li>
+                        </ul>
+                    </div>
+
+                    <div class="carta-seccion">    
+                        <h3>Pastelería</h3>
+                        <ul>
+                            <li>Croissant clásico — $2.80</li>
+                            <li>Medialuna rellena — $3.20</li>
+                            <li>Torta de chocolate — $4.00</li> 
+                            <li>Cheesecake — $4.50</li>
+                        </ul>
+                    </div>
+                
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria">
+            <!--Carrusel-->
+            <h2>Galería</h2>
+            
+            <div class="carrusel">
+                <button class="carrusel-btn prev">‹</button>
+
+                <div class="carrusel-contenedor">
+                    <div class="carrusel-item" style="background-image: url(img/1.jpg);"></div>
+                    <div class="carrusel-item" style="background-image: url(img/2.jpg);"></div>
+                    <div class="carrusel-item" style="background-image: url(img/3.jpg);"></div>
+                    <div class="carrusel-item" style="background-image: url(img/4.jpg);"></div>
+                </div>
+                
+                <div class="carrusel-indicadores">
+                    <span class="indicador activo"></span>
+                    <span class="indicador"></span>
+                    <span class="indicador"></span>
+                    <span class="indicador"></span>
+                </div>
+
+                <button class="carrusel-btn next">›</button>
+            </div>    
+        </section>
+
+        
+        
+
+        <section id="contacto" class="direccion">
+            <div class="contacto-contenido">
+                <div class="contacto-bloque">
+                    <p>Dirección:</p>
+                    <ul class="direccion-lista">
+                        <li>Av San Martín 458</li>
+                        <li>Barrio Centro</li>
+                        <li>Ciudad Ejemplo</li> 
+                    </ul>
+                </div>
+                <div class="contacto-bloque">
+                    <p>Horarios:</p>
+                    <ul class="horarios">
+                        <li>Lunes a Viernes:8:00 - 20:00</li>
+                        <li>Sábados:9:00 - 21:00</li>
+                        <li>Domingos:Cerrado</li> 
+                    </ul>  
+                </div>  
+        </section>
+    </main>
+    
+    <footer class="footer">
+        <!--Footer-->
+        <a href="https://wa.me/5521959242011?text=Hola%20quiero%20informacion" 
+        class="btn-contacto" 
+        target="_blank"
+        aria-label="Contactar por WhatsApp, se abre en una nueva pestaña">
+        Contáctanos
+        </a>
+        <h2>Cafetería Esquina 9</h2>
+    </footer>
+
+    <button id="btnTop" aria-label="Volver arriba">↑</button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
